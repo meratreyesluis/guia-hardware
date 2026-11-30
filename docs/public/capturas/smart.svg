@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="monospace" font-size="15">
+<rect width="800" height="500" fill="#1e1e1e"/><rect width="800" height="34" fill="#c98a12"/>
+<text x="16" y="23" fill="#000" font-weight="bold">Estado SMART: PRECAUCIÓN · WDC WD10EZEX 1 TB · 38 °C</text>
+<text x="16" y="70" fill="#9cdcfe">ID  Atributo                     Actual Peor Umbral  Valor bruto</text>
+<line x1="16" y1="80" x2="784" y2="80" stroke="#555"/>
+<g fill="#d4d4d4"><text x="16" y="108">01  Raw Read Error Rate           200   200   051          0</text>
+<text x="16" y="168">09  Power-On Hours                 61    61   000      28734</text>
+<text x="16" y="198">0C  Power Cycle Count              98    98   000       2311</text>
+<text x="16" y="228">C2  Temperature                   112   103   000         38</text>
+<text x="16" y="288">C6  Offline Uncorrectable         200   200   000          0</text>
+<text x="16" y="318">C7  UDMA CRC Error Count          200   200   000          0</text></g>
+<g fill="#ff6b6b"><text x="16" y="138">05  Reallocated Sectors Count     187   187   140         96</text>
+<text x="16" y="258">C5  Current Pending Sector        200   200   000         12</text></g>
+<text x="16" y="370" fill="#6a9955"># 05 y C5 &gt; 0 → el disco está sustituyendo sectores dañados.</text>
+<text x="16" y="396" fill="#6a9955"># Hacer copia de seguridad cuanto antes y planificar el cambio.</text>
+</svg>

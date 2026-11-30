@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="monospace" font-size="16">
+<rect width="800" height="500" fill="#0b1a3a"/><rect width="800" height="34" fill="#1e4fbf"/>
+<text x="16" y="23" fill="#fff" font-weight="bold">Test de memoria RAM · Simulación de diagnóstico</text>
+<g fill="#dfe6f3"><text x="16" y="68">CPU: Intel Core i5 · 3.20 GHz   Memoria: 16384 MB DDR4-3200 (2 x 8 GB)</text>
+<text x="16" y="94">Pasada: <tspan font-weight="bold">2 / 4</tspan>   Test actual: <tspan font-weight="bold">#6 Moving inversions (random)</tspan></text>
+<text x="16" y="164">Progreso total: 62%   Tiempo: 00:47:12</text></g>
+<rect x="16" y="112" width="700" height="24" fill="#222" stroke="#3fbf8f"/><rect x="16" y="112" width="434" height="24" fill="#33cc99"/>
+<text x="20" y="214" fill="#f5c26b">Test Descripción</text><text x="400" y="214" fill="#f5c26b">Resultado</text>
+<g fill="#dfe6f3"><text x="20" y="238">#0   Address test, walking ones</text><text x="20" y="262">#3   Moving inversions, ones &amp; zeros</text><text x="20" y="286">#5   Block move</text><text x="20" y="310">#7   Random number sequence</text></g>
+<g fill="#5fd35f"><text x="400" y="238">OK</text><text x="400" y="262">OK</text><text x="400" y="286">OK</text></g>
+<text x="400" y="310" fill="#ff6b6b">2 ERRORES · 0x2F4A1C800</text>
+<text x="16" y="360" fill="#ff6b6b">⚠ Errores detectados: 2 → probar los módulos uno a uno</text>
+</svg>
